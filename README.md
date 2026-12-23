@@ -98,7 +98,7 @@ The CLI accepts these chain identifiers: `eth`, `bsc`, `polygon`, `optimism`, `a
 python -m pytest tests -q
 ```
 
-The suite covers the pipeline stages, the reentrancy signals, the router, the research modules and the public dataset importers. CI runs the same command on every push and pull request (`.github/workflows/ci.yml`), plus a leakage check on the evaluation harness. There is also `run_tests_nopytest.py`, a stdlib only runner for machines without pytest.
+The suite covers the pipeline stages, the reentrancy signals, the router, the research modules and the public dataset importers. There is also `run_tests_nopytest.py`, a stdlib only runner for machines without pytest.
 
 ## Benchmark and datasets
 
